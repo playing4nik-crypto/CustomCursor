@@ -168,3 +168,4 @@ See `.github/workflows/build.yml` template below if you want cloud builds.
 | Shizuku permission denied | Re-run start.sh via ADB, then grant in Shizuku app |
 | Build fails: `sdk.dir` not set | Copy `local.properties.template` → `local.properties` |
 | Gradle download hangs in Termux | Use a VPN or set `distributionUrl` to a local cache |
+
